@@ -1,5 +1,5 @@
 """
-EJERCICIO N° 1
+EJERCICIO N° 1git
 class Rectangulo:
     def __init__(self, base, altura):
         self.base = base
